@@ -1,6 +1,6 @@
 ---
 name: rule-demo
-description: Use when testing branch rules. Made-up example.
+description: Use when testing branch rules. Made-up example, second version.
 ---
 
 # Steps
